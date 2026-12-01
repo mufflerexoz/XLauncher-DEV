@@ -1,4 +1,4 @@
-<p align="center"><img width="96" alt="XLauncher logo" src="https://github.com/user-attachments/assets/5c5822be-db00-42be-9be7-c6c57c35b436" /></p>
+<p align="center"><img width="96" alt="XLauncher logo" src="logo.png" /></p>
 
 <h1 align="center">XLauncher</h1>
 
@@ -10,7 +10,7 @@ Phones · Tablets · Handhelds · Android TV — touch, TV remote and game contr
 A full-screen home launcher with a console-dashboard look: dark backdrop, a centered top navigation bar,
 square **Jump back in** tiles and wide banner cards with a bright focus outline.
 
-**Latest version: 7.1.1** · Requires Android 8.0 or newer
+**Latest version: 7.6.2** · Requires Android 8.0 or newer
 
 ---
 
@@ -22,13 +22,15 @@ XLauncher is **free to use**. **Premium** is a single one-time purchase through 
 |---|:---:|:---:|
 | Full-screen launcher for phone, tablet, handheld and Android TV | ✅ | ✅ |
 | Wallpaper: built-in, your own picture, or device / live wallpaper, with dimming | ✅ | ✅ |
-| **Library** with All / Games / Frontend tabs and search | ✅ | ✅ |
+| **Library** with Apps / Games / Frontend tabs and search | ✅ | ✅ |
 | Automatic game artwork (your own SteamGridDB / TheGamesDB / IGDB / Google keys) | ✅ | ✅ |
 | Backup & restore | ✅ | ✅ |
 | **Banner Home** rows (folders of pinned banners) | 1 row | Unlimited |
 | Pinned banners | Up to 3 | Unlimited |
+| **Boot video** when XLauncher starts | XLauncher video | Your own video, or off |
+| **Dashboard** style — X Dashboard, Play Home Screen, Switch Home Menu | X Dashboard | ✅ |
 | **Avatar** — 6 built-in avatars or your own picture | Default avatar | ✅ |
-| **Accent colors** (8 choices) | Green | ✅ |
+| **Accent colors** (8 choices, one per dashboard) | Green | ✅ |
 | **Customize apps** — tile image, icon, banner image and name | — | ✅ |
 | **Hide apps** from the Library (open or unhide them anytime) | — | ✅ |
 | **Emulator frontend platforms** — ROM folders for GB, GBA, SNES, PS1, GameCube… and custom platforms (e.g. Switch) | — | ✅ |
