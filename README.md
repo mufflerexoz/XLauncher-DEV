@@ -11,7 +11,7 @@ XLauncher turns your phone, tablet, handheld or Android TV into a game console. 
 and gaming frontend with a console-dashboard look: a dark backdrop, a centered top bar, big **Jump back in** tiles
 and wide banner cards with a bright focus outline. It works with touch, D-pad and TV remotes, and game controllers.
 
-**Latest version: 7.6.5** · Requires Android 8.0 or newer
+**Latest version: 7.6.6** · Requires Android 8.0 or newer
 
 ---
 
