@@ -5,13 +5,15 @@
 <p align="center"><b>Console-style home launcher & game frontend for phones, handhelds and Android TV</b><br/>
 Phones · Tablets · Handhelds · Android TV — touch, TV remote and game controller ready</p>
 
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.xlauncher.mufflerexoz"><img height="80" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" /></a></p>
+
 <img width="1024" height="500" alt="XLauncher" src="https://github.com/user-attachments/assets/976f8b40-1510-4c51-b7ec-d04c9ef869fa" />
 
 XLauncher turns your phone, tablet, handheld or Android TV into a game console. It is a full-screen home launcher
 and gaming frontend with a console-dashboard look: a dark backdrop, a centered top bar, big **Jump back in** tiles
 and wide banner cards with a bright focus outline. It works with touch, D-pad and TV remotes, and game controllers.
 
-**Latest version: 7.6.6** · Requires Android 8.0 or newer
+**Latest version: 7.6.6** · Requires Android 8.0 or newer · **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.xlauncher.mufflerexoz)**
 
 ---
 
@@ -38,6 +40,8 @@ XLauncher is **free to use**. **Premium** is a single one-time purchase through 
 | *Find artwork online* with a full preview before applying | — | ✅ |
 | **Hide apps** from the Library (open or unhide them anytime) | — | ✅ |
 | **Emulator frontend platforms** — ROM folders for GB, GBA, SNES, PS1, GameCube… and custom platforms | — | ✅ |
+
+**Download:** [XLauncher on Google Play](https://play.google.com/store/apps/details?id=com.xlauncher.mufflerexoz)
 
 **How to get Premium:** open XLauncher → **Settings → Premium → Unlock Premium**.
 Already bought it, or changed device? Use **Restore purchase** on the same page while signed in with the same Google account.
